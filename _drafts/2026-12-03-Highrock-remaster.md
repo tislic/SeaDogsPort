@@ -24,7 +24,7 @@ tags: [Скриншоты]
 image: "/assets/images/Highrock-art.jpg"
 
 # Текстовое описание главного изображения для доступности.
-image_alt: ""
+image_alt: "Хайрок арт"
 ---
 <html>
 <head>
