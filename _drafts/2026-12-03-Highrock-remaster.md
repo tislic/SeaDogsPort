@@ -44,8 +44,7 @@ image_alt: "Хайрок арт"
 <img src="/assets/images/Highrock-vanilla.jpg" alt="Здание Хайрок"><br>
 а вот так, здание уже выглядит сейчас: <br>
 <br>
-<img src="/assets/images/Highrock-after.jpg" alt="Здание Хайрок
-ремайстер"><br>
+<img src="/assets/images/Highrock-after.jpg" alt="Здание Хайрок ремастер"><br>
 и это не окончательный вариант. Я говорю про здание 🙂 а не про брусчатку, на момент когда делался скриншот она еще имела старый вид.
 </body>
 </html>
