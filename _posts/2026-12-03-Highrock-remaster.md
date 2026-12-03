@@ -41,6 +41,6 @@ image_alt: ""
 Работа на сухопутной частью идет полным ходом, к примеру, так
 выглядит здание Хайрока
 Хайрок - ваниль<br>
-<img src="https://github.com/tislic/SeaDogsPort/blob/main/assets/images/Highrock-vanilla.jpg" alt="Здание Хайрок"><br>
+<img src="/assets/images/Highrock-vanilla.jpg" alt="Здание Хайрок"><br>
 </body>
 </html>
