@@ -29,7 +29,6 @@ image_alt: ""
 <html>
 <head>
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
-<title></title>
 </head>
 <body>
 Да-да, вы не ослышались ни сюжет, ни геймплей, а именно графика,
